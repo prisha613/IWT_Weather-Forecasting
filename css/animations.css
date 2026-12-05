@@ -1,0 +1,206 @@
+
+/* =========================================
+   BEFORE YOU GO - ANIMATIONS
+========================================= */
+
+/* MAIN ENTRANCE ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CARD ENTRANCE - OPACITY ONLY */
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* FLOATING WEATHER ICON */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* MAIN CONTENT */
+.main-content {
+    animation: fadeUp 0.6s ease both;
+}
+
+.weather-hero {
+    animation: fadeUp 0.7s ease both;
+}
+
+.hero-weather-icon {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* WELCOME HEADER */
+.welcome-eyebrow {
+    animation: fadeUp 0.6s ease both;
+}
+ 
+/* LETTER-BY-LETTER WELCOME TITLE */
+.welcome-title {
+    display: inline-block;
+    animation: titlePop 0.8s ease both;
+    transform-origin: left center;
+}
+
+@keyframes titlePop {
+    0% {
+        opacity: 0;
+        letter-spacing: 8px;
+        transform: scale(0.96);
+    }
+    60% {
+        opacity: 1;
+        letter-spacing: 1px;
+        transform: scale(1.03);
+    }
+    100% {
+        opacity: 1;
+        letter-spacing: normal;
+        transform: scale(1);
+    }
+}
+
+.welcome-subtitle {
+    animation: fadeUp 0.8s ease 0.25s both;
+}
+
+.welcome-date {
+    animation: fadeUp 0.8s ease 0.4s both;
+}
+
+/* WEATHER CARDS - ENTRANCE */
+.metric-card,
+.city-card,
+.timing-card,
+.weekly-card,
+.hourly-card,
+.aqi-card,
+.detail-card,
+.contact-form-card {
+    animation: cardAppear 0.8s ease both;
+}
+
+/* CITY CARDS APPEAR ONE AFTER ANOTHER */
+.row > [class*="col"]:nth-child(1) .city-card {
+    animation-delay: 0.1s;
+}
+
+.row > [class*="col"]:nth-child(2) .city-card {
+    animation-delay: 0.2s;
+}
+
+.row > [class*="col"]:nth-child(3) .city-card {
+    animation-delay: 0.3s;
+}
+
+.row > [class*="col"]:nth-child(4) .city-card {
+    animation-delay: 0.4s;
+}
+
+.row > [class*="col"]:nth-child(5) .city-card {
+    animation-delay: 0.5s;
+}
+
+.row > [class*="col"]:nth-child(6) .city-card {
+    animation-delay: 0.6s;
+}
+
+/* VISIBLE CARD HOVER EFFECTS */
+.metric-card,
+.city-card,
+.timing-card,
+.weekly-card,
+.hourly-card,
+.aqi-card,
+.detail-card,
+.contact-form-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.metric-card:hover,
+.city-card:hover,
+.timing-card:hover,
+.weekly-card:hover,
+.hourly-card:hover,
+.aqi-card:hover,
+.detail-card:hover,
+.contact-form-card:hover {
+    transform: translateY(-8px) scale(1.015);
+    box-shadow: 0 16px 32px rgba(43, 105, 160, 0.2);
+}
+
+/* WEATHER ICON HOVER */
+.city-card .weather-icon {
+    transition: transform 0.3s ease;
+}
+
+.city-card:hover .weather-icon {
+    transform: scale(1.15) rotate(-5deg);
+}
+
+/* BUTTONS AND LINKS */
+.nav-link,
+button,
+.btn,
+.primary-button,
+.theme-button,
+.text-link,
+.city-suggestions a {
+    transition: all 0.25s ease;
+}
+
+/* BUTTON HOVER */
+button:hover,
+.btn:hover,
+.primary-button:hover,
+.theme-button:hover,
+.text-link:hover,
+.city-suggestions a:hover {
+    transform: translateY(-3px);
+}
+
+/* BUTTON PRESS */
+button:active,
+.btn:active,
+.primary-button:active,
+.theme-button:active {
+    transform: scale(0.94);
+}
+
+/* NAVIGATION HOVER */
+.nav-link:hover {
+    transform: translateX(5px);
+}
+
+/* THEME SWITCH FEEDBACK */
+.theme-button:active {
+    box-shadow: 0 0 0 4px rgba(57, 152, 232, 0.15);
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

@@ -1,0 +1,263 @@
+/* =========================================
+   RESPONSIVE STYLES
+========================================= */
+
+@media (max-width: 1100px) {
+  .main-content {
+    padding: 30px 25px;
+  }
+
+  .sidebar {
+    width: 215px;
+  }
+
+  .week-row {
+    grid-template-columns: 1fr 30px 1fr 1fr 80px;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 800px) {
+  .app-shell {
+    display: block;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    height: auto;
+    position: relative;
+    padding: 15px 18px;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .brand {
+    margin-bottom: 18px;
+  }
+
+  .nav-heading,
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .side-nav {
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 5px 2px 10px;
+    gap: 8px;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .side-nav .nav-link {
+    flex: 0 0 auto;
+    min-height: 42px;
+    padding: 10px 14px;
+    border-radius: 10px;
+  }
+
+  .nav-link {
+    white-space: nowrap;
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .main-content {
+    padding: 25px 20px;
+  }
+
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .main-content {
+    padding: 22px 14px;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .date-pill {
+    white-space: normal;
+    .city-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .city-card {
+      min-width: 0;
+      padding: 15px 12px;
+    }
+
+    .city-card h3 {
+      font-size: 15px;
+    }
+
+    .city-card p {
+      font-size: 12px;
+    }
+    .checklist-card {
+      padding: 20px 16px;
+    }
+
+    .checklist-item {
+      gap: 10px;
+      padding: 12px 0;
+      font-size: 13px;
+    }
+
+    .checklist-item input {
+      flex: 0 0 auto;
+    }
+    .section {
+      margin-bottom: 28px;
+    }
+
+    .section-heading {
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .section-heading h2 {
+      font-size: 20px;
+    }
+
+    .section-subtitle {
+      font-size: 12px;
+      line-height: 1.5;
+    }
+  }
+  .weather-hero {
+    padding: 25px 22px;
+    min-height: 270px;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .hero-info {
+    min-width: 0;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-weather-icon {
+    flex: 0 0 auto;
+  }
+
+  .hero-info h2 {
+    font-size: 25px;
+  }
+
+  .hero-weather-icon {
+    font-size: 70px;
+    margin-right: 0;
+    align-self: flex-start;
+  }
+
+  .temperature {
+    font-size: 52px;
+  }
+
+  .hourly-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 16px 12px;
+  }
+
+  .hour-item {
+    min-width: 0;
+    padding: 16px 8px;
+  }
+
+  .hour-item p {
+    font-size: 11px;
+    padding: 6px 9px;
+  }
+
+  .hour-item h3 {
+    font-size: 21px;
+  }
+
+  .precipitation-chance {
+    font-size: 10px;
+  }
+  .week-row {
+    grid-template-columns: minmax(55px, 1fr) 24px minmax(45px, 1fr) 65px;
+    gap: 6px;
+    font-size: 11px;
+    padding: 12px 9px;
+    min-width: 0;
+  }
+
+  .week-row > * {
+    min-width: 0;
+  }
+
+  .week-row b {
+    font-size: 10px;
+    white-space: nowrap;
+  }
+
+  .week-row > span:nth-child(3) {
+    display: none;
+  }
+
+  .week-row b {
+    font-size: 10px;
+  }
+
+  .aqi-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .aqi-visual {
+    align-self: center;
+  }
+
+  .footer {
+    flex-direction: column;
+  }
+
+  .about-hero {
+    padding: 40px 20px;
+  }
+
+  .about-hero h2 {
+    font-size: 27px;
+  }
+
+  .contact-intro,
+  .contact-form-card {
+    padding: 23px;
+  }
+}
+
+@media (max-width: 380px) {
+  .nav-link {
+    padding: 9px 8px;
+    font-size: 11px;
+  }
+
+  .brand {
+    font-size: 17px;
+  }
+
+  .city-weather strong {
+    font-size: 20px;
+  }
+
+  .metric-card {
+    padding: 14px;
+  }
+
+  .metric-card h3 {
+    font-size: 20px;
+  }
+}
