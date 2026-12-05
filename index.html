@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Before You Go | Weather Dashboard</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+
+  <body>
+    <input type="checkbox" id="theme-toggle" class="theme-checkbox" />
+
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a href="index.html" class="brand">
+          <div class="brand-icon">
+            <i class="bi bi-cloud-sun"></i>
+          </div>
+          <span>Before You Go</span>
+        </a>
+
+        <p class="nav-heading">MENU</p>
+
+        <nav class="side-nav">
+          <a href="index.html" class="nav-link active">⌂ <span>Home</span></a>
+          <a href="forecast.html" class="nav-link">▦ <span>Forecast</span></a>
+          <a href="other-details.html" class="nav-link"
+            >◈ <span>Other Details</span></a
+          >
+          <a href="about.html" class="nav-link">ⓘ <span>About</span></a>
+          <a href="contact.html" class="nav-link">✉ <span>Contact</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <p>Plan your day with confidence.</p>
+          <label for="theme-toggle" class="theme-button">
+            ◐ <span>Dark</span>
+          </label>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar welcome-header">
+          <div class="welcome-content">
+            <p class="eyebrow welcome-eyebrow">WEATHER OVERVIEW</p>
+
+            <h1 class="welcome-title">Good afternoon!</h1>
+
+            <p class="muted welcome-subtitle">
+              Here's your weather update for today.
+            </p>
+          </div>
+
+          <div class="date-pill welcome-date">📅 02 December 2026</div>
+        </header>
+
+        <!-- CITY SEARCH -->
+        <section class="city-search-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">FIND YOUR CITY</p>
+              <h2>Where are you travelling?</h2>
+              <p class="muted">Choose a city to explore its weather.</p>
+            </div>
+          </div>
+
+          <div class="city-search-box">
+            <i class="bi bi-search"></i>
+            <input
+              type="text"
+              list="city-list"
+              placeholder="Search from 12 available cities..."
+              aria-label="Search available cities"
+            />
+
+            <datalist id="city-list">
+              <option value="New Delhi"></option>
+              <option value="Mumbai"></option>
+              <option value="Hyderabad"></option>
+              <option value="Lucknow"></option>
+              <option value="Ahmedabad"></option>
+              <option value="Bengaluru"></option>
+              <option value="Kolkata"></option>
+              <option value="Indore"></option>
+              <option value="Chandigarh"></option>
+              <option value="Chennai"></option>
+              <option value="Pune"></option>
+              <option value="Jaipur"></option>
+            </datalist>
+          </div>
+          <div class="city-suggestions">
+            <a href="mumbai.html">Mumbai</a>
+            <a href="hyderabad.html">Hyderabad</a>
+            <a href="lucknow.html">Lucknow</a>
+            <a href="ahmedabad.html">Ahmedabad</a>
+            <a href="bengaluru.html">Bengaluru</a>
+            <a href="kolkata.html">Kolkata</a>
+            <a href="indore.html">Indore</a>
+            <a href="chandigarh.html">Chandigarh</a>
+            <a href="chennai.html">Chennai</a>
+            <a href="pune.html">Pune</a>
+            <a href="jaipur.html">Jaipur</a>
+          </div>
+        </section>
+
+        <section class="weather-hero city-hero delhi-hero">
+          <div class="hero-info">
+            <span class="location-tag">📍 New Delhi, India</span>
+            <h2>Clear skies,<br />beautiful day.</h2>
+            <p class="hero-description">
+              A lovely day to step outside and explore.
+            </p>
+
+            <div class="temperature">22<span>°C</span></div>
+
+            <p class="feels-like">Feels like 26°C</p>
+            <p class="high-low">↑ 27°C &nbsp;&nbsp; ↓ 16°C</p>
+          </div>
+
+          <div class="hero-weather-icon">☀️</div>
+        </section>
+        <br />
+        <!-- SMART DAY PLANNER -->
+        <section class="section planner-section">
+          <div class="section-heading">
+            <div>
+              <h2>Smart Day Planner</h2>
+              <p class="section-subtitle">
+                Make the most of your day with weather-friendly activities.
+              </p>
+            </div>
+            <span class="badge text-bg-success rounded-pill px-3 py-2">
+              Today's Guide
+            </span>
+          </div>
+
+          <div class="alert alert-light border rounded-4 mb-4">
+            <strong>Today's recommendation:</strong>
+            Pleasant weather is suitable for outdoor activities. Carry water and
+            enjoy your day!
+          </div>
+
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="card planner-card h-100 border-0 shadow-sm rounded-4">
+                <div class="card-body p-4">
+                  <div class="fs-1 mb-3">🚶</div>
+                  <h5 class="fw-bold">Morning Walk</h5>
+                  <p class="text-secondary">
+                    Enjoy a refreshing walk while the weather is cool.
+                  </p>
+                  <span class="badge text-bg-success">Great Choice</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card planner-card h-100 border-0 shadow-sm rounded-4">
+                <div class="card-body p-4">
+                  <div class="fs-1 mb-3">📸</div>
+                  <h5 class="fw-bold">Outdoor Photography</h5>
+                  <p class="text-secondary">
+                    Capture sunny skies and explore beautiful places.
+                  </p>
+                  <span class="badge text-bg-primary">Recommended</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card planner-card h-100 border-0 shadow-sm rounded-4">
+                <div class="card-body p-4">
+                  <div class="fs-1 mb-3">☕</div>
+                  <h5 class="fw-bold">Relax Outdoors</h5>
+                  <p class="text-secondary">
+                    Spend some time at an outdoor café or garden.
+                  </p>
+                  <span class="badge text-bg-warning">Worth Trying</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <br />
+        <!-- CITY COMPARISON -->
+        <section class="section comparison-section">
+          <div class="section-heading">
+            <div>
+              <h2>City Comparison</h2>
+              <p class="section-subtitle">
+                Explore how the weather differs across popular cities.
+              </p>
+            </div>
+            <span class="badge text-bg-primary rounded-pill px-3 py-2">
+              City Watch
+            </span>
+          </div>
+
+          <div class="table-responsive comparison-table-wrapper">
+            <table class="table align-middle mb-0">
+              <thead>
+                <tr>
+                  <th>City</th>
+                  <th>Temperature</th>
+                  <th>Condition</th>
+                  <th>Humidity</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td><strong>New Delhi</strong></td>
+                  <td>22°C</td>
+                  <td>☀️ Sunny</td>
+                  <td>58%</td>
+                </tr>
+
+                <tr>
+                  <td><strong>Mumbai</strong></td>
+                  <td>30°C</td>
+                  <td>🌤️ Partly Cloudy</td>
+                  <td>76%</td>
+                </tr>
+
+                <tr>
+                  <td><strong>Bengaluru</strong></td>
+                  <td>25°C</td>
+                  <td>⛅ Cloudy</td>
+                  <td>68%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="comparison-note">
+            <small
+              >Weather values are illustrative sample data, not live
+              readings.</small
+            >
+          </p>
+        </section>
+        <!-- WEATHER INSIGHTS -->
+        <section class="section insights-section">
+          <div class="section-heading">
+            <div>
+              <h2>Weather Insights</h2>
+              <p class="section-subtitle">
+                A few helpful things to know before heading out.
+              </p>
+            </div>
+            <span class="badge text-bg-info rounded-pill px-3 py-2">
+              Daily Insights
+            </span>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="insight-card h-100">
+                <div class="insight-icon">🌤️</div>
+                <div>
+                  <h5>Comfortable Conditions</h5>
+                  <p>
+                    The displayed temperature is 22°C. Light outdoor activities
+                    may be enjoyable.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="insight-card h-100">
+                <div class="insight-icon">💧</div>
+                <div>
+                  <h5>Humidity Check</h5>
+                  <p>
+                    Humidity is 58%. Stay hydrated throughout the day,
+                    especially during outdoor activities.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="insight-card h-100">
+                <div class="insight-icon">🌬️</div>
+                <div>
+                  <h5>Wind Conditions</h5>
+                  <p>
+                    Wind speed is 12 km/h. A light breeze may make the weather
+                    feel cooler.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="insight-card h-100">
+                <div class="insight-icon">🌿</div>
+                <div>
+                  <h5>Air Quality</h5>
+                  <p>
+                    The displayed AQI is 78. Consider checking local air-quality
+                    guidance before extended outdoor activity.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="comparison-note mt-3">
+            <small
+              >Insights are based on illustrative sample values, not live
+              measurements.</small
+            >
+          </p>
+        </section>
+        <section class="section-block">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">AT A GLANCE</p>
+              <h2>Today's highlights</h2>
+            </div>
+            <a href="other-details.html" class="text-link"
+              >View all details →</a
+            >
+          </div>
+
+          <div class="row g-3">
+            <div class="col-6 col-lg-3">
+              <div class="metric-card">
+                <span class="metric-icon">💧</span>
+                <p>Humidity</p>
+                <h3>76%</h3>
+                <small>Comfortable levels</small>
+              </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+              <div class="metric-card">
+                <span class="metric-icon">🌬️</span>
+                <p>Wind speed</p>
+                <h3>12 km/h</h3>
+                <small>Gentle breeze</small>
+              </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+              <div class="metric-card">
+                <span class="metric-icon">🌧️</span>
+                <p>Precipitation</p>
+                <h3>0 mm</h3>
+                <small>No precipitation expected</small>
+              </div>
+            </div>
+
+            <div class="col-6 col-lg-3">
+              <div class="metric-card">
+                <span class="metric-icon">👁️</span>
+                <p>Visibility</p>
+                <h3>8 km</h3>
+                <small>Good visibility</small>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TRAVEL READY CHECKLIST -->
+        <section class="section-block travel-checklist-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">BEFORE YOU LEAVE</p>
+              <h2>Are you ready to go?</h2>
+              <p class="muted">
+                A quick checklist to help you prepare for the day.
+              </p>
+            </div>
+          </div>
+
+          <form class="travel-checklist-card">
+            <div class="row g-3">
+              <div class="col-6 col-md-4">
+                <label class="checklist-item">
+                  <input type="checkbox" />
+                  <span>Check today's forecast</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <label class="checklist-item">
+                  <input type="checkbox" />
+                  <span>Carry an umbrella</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <label class="checklist-item">
+                  <input type="checkbox" />
+                  <span>Carry a water bottle</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <label class="checklist-item">
+                  <input type="checkbox" />
+                  <span>Pack sunglasses</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <label class="checklist-item">
+                  <input type="checkbox" />
+                  <span>Keep your ID card</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <label class="checklist-item">
+                  <input type="checkbox" />
+                  <span>Charge your phone</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <label class="checklist-item">
+                  <input type="checkbox" />
+                  <span>Carry your essentials</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <label class="checklist-item">
+                  <input type="checkbox" />
+                  <span>Wear suitable clothing</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <label class="checklist-item">
+                  <input type="checkbox" />
+                  <span>Check air quality (AQI)</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <label class="checklist-item">
+                  <input type="checkbox" />
+                  <span>Carry a face mask if needed</span>
+                </label>
+              </div>
+              <div class="col-6 col-md-4">
+                <label class="checklist-item">
+                  <input type="checkbox" />
+                  <span>Check local weather alerts</span>
+                </label>
+              </div>
+
+              <div class="col-6 col-md-4">
+                <label class="checklist-item">
+                  <input type="checkbox" />
+                  <span>Keep emergency contacts handy</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="checklist-actions">
+              <button type="reset" class="btn btn-outline-secondary">
+                <i class="bi bi-arrow-counterclockwise"></i> Reset Checklist
+              </button>
+
+              <input type="checkbox" id="ready-toggle" class="ready-checkbox" />
+              <label for="ready-toggle" class="btn btn-primary">
+                <i class="bi bi-check-circle"></i> I'm Ready to Go
+              </label>
+
+              <p class="ready-message">
+                <i class="bi bi-check-circle-fill"></i>
+                You're all set! Have a wonderful day.
+              </p>
+            </div>
+          </form>
+        </section>
+
+        <section class="section-block">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">EXPLORE INDIA</p>
+              <h2>Weather around you</h2>
+            </div>
+            <a href="forecast.html" class="text-link">Full forecast →</a>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-6 col-md-4 col-xl-3">
+              <a href="index.html" class="city-card city-explorer-link">
+                <p>📍 New Delhi</p>
+                <div class="city-weather">
+                  <span class="weather-icon sunny">
+                    <i class="bi bi-sun-fill"></i>
+                  </span>
+                  <strong>24°C</strong>
+                </div>
+                <div class="city-temperatures">
+                  <span>Min 16°C</span>
+                  <span>Max 27°C</span>
+                </div>
+                <small>Clear sky</small>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl-3">
+              <a href="index.html" class="city-card city-explorer-link"></a>
+                <p>📍 Mumbai</p>
+                <div class="city-weather">
+                  <span class="weather-icon sunny"
+                    ><i class="bi bi-cloud-sun-fill"></i
+                  ></span>
+                  <strong>30°C</strong>
+                </div>
+                <div class="city-temperatures">
+                  <span>Min 24°C</span>
+                  <span>Max 32°C</span>
+                </div>
+                <small>Partly cloudy</small>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl-3">
+              <a href="index.html" class="city-card city-explorer-link"></a>
+                <p>📍 Hyderabad</p>
+                <div class="city-weather">
+                  <span class="weather-icon sunny"
+                    ><i class="bi bi-sun-fill"></i
+                  ></span>
+                  <strong>28°C</strong>
+                </div>
+                <div class="city-temperatures">
+                  <span>Min 19°C</span>
+                  <span>Max 29°C</span>
+                </div>
+                <small>Sunny</small>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl-3">
+              <a href="index.html" class="city-card city-explorer-link"></a>
+                <p>📍 Lucknow</p>
+                <div class="city-weather">
+                  <span class="weather-icon sunny"
+                    ><i class="bi bi-cloud-haze-fill"></i
+                  ></span>
+                  <strong>21°C</strong>
+                </div>
+                <div class="city-temperatures">
+                  <span>Min 13°C</span>
+                  <span>Max 23°C</span>
+                </div>
+                <small>Hazy</small>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl-3">
+              <a href="index.html" class="city-card city-explorer-link"></a>
+                <p>📍 Ahmedabad</p>
+                <div class="city-weather">
+                  <span class="weather-icon sunny"
+                    ><i class="bi bi-sun-fill"></i
+                  ></span>
+                  <strong>29°C</strong>
+                </div>
+                <div class="city-temperatures">
+                  <span>Min 18°C</span>
+                  <span>Max 30°C</span>
+                </div>
+                <small>Sunny</small>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl-3">
+              <a href="index.html" class="city-card city-explorer-link"></a>
+                <p>📍 Bengaluru</p>
+                <div class="city-weather">
+                  <span class="weather-icon sunny"
+                    ><i class="bi bi-cloud-sun-fill"></i
+                  ></span>
+                  <strong>26°C</strong>
+                </div>
+                <div class="city-temperatures">
+                  <span>Min 19°C</span>
+                  <span>Max 27°C</span>
+                </div>
+                <small>Partly cloudy</small>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl-3">
+              <a href="index.html" class="city-card city-explorer-link"></a>
+                <p>📍 Kolkata</p>
+                <div class="city-weather">
+                  <span class="weather-icon sunny"
+                    ><i class="bi bi-cloud-fill"></i
+                  ></span>
+                  <strong>27°C</strong>
+                </div>
+                <div class="city-temperatures">
+                  <span>Min 20°C</span>
+                  <span>Max 29°C</span>
+                </div>
+                <small>Cloudy</small>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl-3">
+              <a href="index.html" class="city-card city-explorer-link"></a>
+                <p>📍 Indore</p>
+                <div class="city-weather">
+                  <span class="weather-icon sunny"
+                    ><i class="bi bi-sun-fill"></i
+                  ></span>
+                  <strong>25°C</strong>
+                </div>
+                <div class="city-temperatures">
+                  <span>Min 15°C</span>
+                  <span>Max 27°C</span>
+                </div>
+                <small>Clear sky</small>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl-3">
+              <a href="index.html" class="city-card city-explorer-link"></a>
+                <p>📍 Chandigarh</p>
+                <div class="city-weather">
+                  <span class="weather-icon sunny"
+                    ><i class="bi bi-cloud-sun-fill"></i
+                  ></span>
+                  <strong>23°C</strong>
+                </div>
+                <div class="city-temperatures">
+                  <span>Min 12°C</span>
+                  <span>Max 25°C</span>
+                </div>
+                <small>Partly cloudy</small>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl-3">
+              <a href="index.html" class="city-card city-explorer-link"></a>
+                <p>📍 Chennai</p>
+                <div class="city-weather">
+                  <span class="weather-icon sunny"
+                    ><i class="bi bi-sun-fill"></i
+                  ></span>
+                  <strong>29°C</strong>
+                </div>
+                <div class="city-temperatures">
+                  <span>Min 24°C</span>
+                  <span>Max 31°C</span>
+                </div>
+                <small>Sunny</small>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl-3">
+              <a href="index.html" class="city-card city-explorer-link"></a>
+                <p>📍 Pune</p>
+                <div class="city-weather">
+                  <span class="weather-icon sunny"
+                    ><i class="bi bi-cloud-sun-fill"></i
+                  ></span>
+                  <strong>27°C</strong>
+                </div>
+                <div class="city-temperatures">
+                  <span>Min 17°C</span>
+                  <span>Max 29°C</span>
+                </div>
+                <small>Partly cloudy</small>
+              </a>
+            </div>
+
+            <div class="col-6 col-md-4 col-xl-3">
+              <a href="index.html" class="city-card city-explorer-link"></a>
+                <p>📍 Jaipur</p>
+                <div class="city-weather">
+                  <span class="weather-icon sunny"
+                    ><i class="bi bi-sun-fill"></i
+                  ></span>
+                  <strong>26°C</strong>
+                </div>
+                <div class="city-temperatures">
+                  <span>Min 14°C</span>
+                  <span>Max 28°C</span>
+                </div>
+                <small>Sunny</small>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <p>© 2026 Before You Go. Plan better, wherever you go.</p>
+          <p>Weather values shown are illustrative sample data.</p>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
